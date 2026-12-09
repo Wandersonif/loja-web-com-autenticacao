@@ -1,0 +1,12 @@
+{
+  "name": "Prova 4 - Loja Web",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:4": {}
+  },
+  "postStartCommand": "docker compose up --build -d",
+  "forwardPorts": [8086],
+  "portsAttributes": {
+    "8086": { "label": "Loja Web - Prova 4" }
+  }
+}
