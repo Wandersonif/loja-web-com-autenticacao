@@ -41,7 +41,7 @@
         <div class="container">
             <span class="badge">Projeto Java Web</span>
             <h2>Sua loja de equipamentos de informática</h2>
-            <p>Projeto didático para praticar Servlets, JDBC, PostgreSQL, DAO, JSP e EL/JSTL.</p>
+            <p>Encontre notebooks, monitores e acessórios para o seu dia a dia.</p>
             <div class="hero-acoes">
                 <a class="btn btn-primario" href="produtos">Ver produtos</a>
                 <a class="btn btn-secundario" href="carrinho">Meu carrinho</a>

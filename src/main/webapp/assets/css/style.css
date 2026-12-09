@@ -459,3 +459,6 @@ footer {
     text-align: left;
     border-bottom: 1px solid #dedede;
 }
+.card a.btn-primario {
+    color: #fff;
+}
